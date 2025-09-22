@@ -98,7 +98,7 @@ app.get("/api/filterPosts", async (req, res) => {
 });
 
 // Use Render's provided PORT and bind to 0.0.0.0
-const PORT = parseInt(process.env.PORT, 10) || 3000;
+const PORT = parseInt(process.env.PORT, 10) || 1000;
 const HOST = "0.0.0.0";
 
 const server = app.listen(PORT, HOST, () => {
